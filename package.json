@@ -1,0 +1,53 @@
+{
+  "name": "aus-business-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Australian business data: ABN/ACN validation, ABR lookups, GST registration checks and GST maths.",
+  "license": "MIT",
+  "author": "Billy Storrs",
+  "type": "module",
+  "bin": {
+    "aus-business-mcp": "dist/index.js"
+  },
+  "main": "dist/server.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "smoke:live": "npm run build && node --env-file=.env scripts/smoke.mjs",
+    "capture-fixtures": "node --env-file=.env scripts/capture-fixtures.mjs",
+    "inspect":"npm run build && npx @modelcontextprotocol/inspector node dist/index.js",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "abn",
+    "acn",
+    "gst",
+    "australia",
+    "abr",
+    "australian-business-register"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^3.2.0"
+  }
+}

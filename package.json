@@ -1,9 +1,10 @@
 {
   "name": "aus-business-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for Australian business data: ABN/ACN validation, ABR lookups, GST registration checks and GST maths.",
   "license": "MIT",
   "author": "Billy Storrs",
+  "mcpName": "io.github.avastious/aus-business-mcp",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/avastious/aus-business-mcp.git"

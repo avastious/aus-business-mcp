@@ -10,7 +10,7 @@ import { registerValidateAbn } from "./tools/validateAbn.js";
 import { registerValidateAcn } from "./tools/validateAcn.js";
 
 export const SERVER_NAME = "aus-business-mcp";
-export const SERVER_VERSION = "0.1.0";
+export const SERVER_VERSION = "0.1.1";
 
 export type CreateServerOptions = Partial<AbrClientOptions>;
 

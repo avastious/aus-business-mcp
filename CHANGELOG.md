@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-02)
+
+- Link the npm package to its GitHub repository, homepage and issue tracker.
+
 ## 0.1.0 (2026-12-02)
 
 First release.

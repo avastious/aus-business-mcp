@@ -1,9 +1,17 @@
 {
   "name": "aus-business-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for Australian business data: ABN/ACN validation, ABR lookups, GST registration checks and GST maths.",
   "license": "MIT",
   "author": "Billy Storrs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avastious/aus-business-mcp.git"
+  },
+  "homepage": "https://github.com/avastious/aus-business-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/avastious/aus-business-mcp/issues"
+  },
   "type": "module",
   "bin": {
     "aus-business-mcp": "dist/index.js"
@@ -28,7 +36,7 @@
     "smoke": "npm run build && node scripts/smoke.mjs",
     "smoke:live": "npm run build && node --env-file=.env scripts/smoke.mjs",
     "capture-fixtures": "node --env-file=.env scripts/capture-fixtures.mjs",
-    "inspect":"npm run build && npx @modelcontextprotocol/inspector node dist/index.js",
+    "inspect": "npm run build && npx @modelcontextprotocol/inspector node dist/index.js",
     "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "keywords": [
